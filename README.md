@@ -12,6 +12,7 @@
 
 ![Discord](https://img.shields.io/badge/Discord-sosikamne-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
 ![Languages](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_RU_%7C_EN-0d1117?style=for-the-badge)
+![Views](https://komarev.com/ghpvc/?username=NeverMeth&style=for-the-badge&color=5865F2&labelColor=0d1117)
 
 </div>
 
@@ -23,6 +24,7 @@
 
 - 🎮 **Roblox Scripter** working mostly with **Lua**
 - 🔐 Interested in **cybersecurity** and how things work under the hood
+- 🦉 **Night owl** — I do my best work late at night
 - 🤖 Pretty **lazy** — I let **AI** handle the boring parts sometimes *(not a vibe coder, i swear)*
 
 ---
@@ -47,7 +49,15 @@
 | **[Nota HUB](https://discord.gg/pscUX4Z8xH)** | Roblox script hub & utilities | `Active` |
 | **Something Else** | Waiting for motivation (or AI) to finish it | `WIP` |
 
-<br/>
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NeverMeth/NeverMeth/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NeverMeth/NeverMeth/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/NeverMeth/NeverMeth/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 <!-- Animated Footer -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:1e2235,100:0d1117&height=90&section=footer" />
