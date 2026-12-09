@@ -11,8 +11,7 @@
 <br/><br/>
 
 ![Discord](https://img.shields.io/badge/Discord-sosikamne-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
-
-<sub>🇷🇺 RU / EN</sub>
+![Languages](https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_RU_%7C_EN-0d1117?style=for-the-badge)
 
 </div>
 
@@ -24,8 +23,7 @@
 
 - 🎮 **Roblox Scripter** working mostly with **Lua**
 - 🔐 Interested in **cybersecurity** and how things work under the hood
-- 🤖 Pretty **lazy** — I let **AI** handle the boring parts when it makes sense
-- 💬 Discord: `sosikamne`
+- 🤖 Pretty **lazy** — I let **AI** handle the boring parts sometimes *(not a vibe coder, I actually know what my code does)*
 
 ---
 
