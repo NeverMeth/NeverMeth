@@ -23,7 +23,7 @@
 - 🎮 **Roblox Scripter (Lua)** & creator of **[Nota HUB](https://discord.gg/pscUX4Z8xH)**
 - 🔐 Interested in **cybersecurity** and poking around how things work under the hood
 - 🤖 Pretty **lazy** — I happily let **AI** handle the boring parts sometimes
-- 💬 Server: **[discord.gg/pscUX4Z8xH](https://discord.gg/pscUX4Z8xH)** · Personal Discord: `YOUR_DISCORD_TAG`
+- 💬 Server: **[discord.gg/pscUX4Z8xH](https://discord.gg/pscUX4Z8xH)** · Personal Discord: `sosikamne`
 
 ---
 
