@@ -1,29 +1,31 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:5865F2&height=200&section=header&text=Sosi&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Roblox%20Scripter%20%7C%20Lua%20%E2%80%A2%20Creator%20of%20Nota%20HUB&descAlignY=62&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1e2235,100:5865F2&height=180&section=header&text=Sosi&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=50" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/NeverMeth">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Roblox+Scripter+%7C+Lua;Creator+of+Nota+HUB;Cybersecurity+enjoyer;Too+lazy+to+skip+using+AI+sometimes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Roblox+Scripter+%7C+Lua;Cybersecurity+enjoyer;Lazy+dev+%E2%80%A2+AI-assisted+sometimes" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-[![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pscUX4Z8xH)
-![Personal Discord](https://img.shields.io/badge/Discord-sosikamne-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
+![Discord](https://img.shields.io/badge/Discord-sosikamne-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
+
+<sub>🇷🇺 RU / EN</sub>
 
 </div>
+
+<br/>
 
 ---
 
 ### `About Me`
 
-- 🇷🇺 **Russian** — I speak both **Russian & English**
-- 🎮 **Roblox Scripter (Lua)** & creator of **[Nota HUB](https://discord.gg/pscUX4Z8xH)**
-- 🔐 Interested in **cybersecurity** and poking around how things work under the hood
-- 🤖 Pretty **lazy** — I happily let **AI** handle the boring parts sometimes
-- 💬 Server: **[discord.gg/pscUX4Z8xH](https://discord.gg/pscUX4Z8xH)** · Personal Discord: `sosikamne`
+- 🎮 **Roblox Scripter** working mostly with **Lua**
+- 🔐 Interested in **cybersecurity** and how things work under the hood
+- 🤖 Pretty **lazy** — I let **AI** handle the boring parts when it makes sense
+- 💬 Discord: `sosikamne`
 
 ---
 
@@ -50,4 +52,4 @@
 <br/>
 
 <!-- Animated Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,100:0d1117&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5865F2,50:1e2235,100:0d1117&height=90&section=footer" />
