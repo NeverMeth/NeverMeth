@@ -1,19 +1,19 @@
 <div align="center">
 
-# `NeveR` 🐾
+# `NeveR`
 
 **Roblox Scripter | Lua** · **Creator of Nota HUB**  
-<sub>*just a cat on a keyboard pressing random keys until it compiles*</sub>
+<sub>*just a cat on a keyboard — too lazy to write clean code twice*</sub>
 
 <br/>
 
-[![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join%20The%20Chaos-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
+[![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
 
 </div>
 
 ---
 
-### `Stuff I Pretend To Know`
+### `Tech Stack`
 
 <div align="center">
 
@@ -30,13 +30,7 @@
 
 ### `Projects`
 
-| Project | What is it? | Status |
+| Project | Description | Status |
 | :--- | :--- | :--- |
-| **[Nota HUB](https://discord.gg/YOUR_INVITE_CODE)** | My pride & joy (somehow works) | `Alive` |
-| **Something Else™** | Either a masterpiece or 400 syntax errors | `Soonish` |
-
----
-
-<div align="center">
-  <sub>no thoughts, head empty, only lua 🐱</sub>
-</div>
+| **[Nota HUB](https://discord.gg/YOUR_INVITE_CODE)** | Roblox script hub & utilities | `Active` |
+| **Something Else** | Probably half-finished until motivation hits | `Idle` |
