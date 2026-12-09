@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:5865F2&height=200&section=header&text=NeveR&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Roblox%20Scripter%20%7C%20Lua%20%E2%80%A2%20Creator%20of%20Nota%20HUB&descAlignY=62&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:5865F2&height=200&section=header&text=Sosi&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Roblox%20Scripter%20%7C%20Lua%20%E2%80%A2%20Creator%20of%20Nota%20HUB&descAlignY=62&descSize=18" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/NeverMeth">
@@ -11,6 +11,7 @@
 <br/><br/>
 
 [![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pscUX4Z8xH)
+![Personal Discord](https://img.shields.io/badge/Discord-YOUR_DISCORD_TAG-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
 
 </div>
 
@@ -18,10 +19,11 @@
 
 ### `About Me`
 
+- 🇷🇺 **Russian** — I speak both **Russian & English**
 - 🎮 **Roblox Scripter (Lua)** & creator of **[Nota HUB](https://discord.gg/pscUX4Z8xH)**
 - 🔐 Interested in **cybersecurity** and poking around how things work under the hood
 - 🤖 Pretty **lazy** — I happily let **AI** handle the boring parts sometimes
-- 💬 Hang out in my Discord: **[discord.gg/pscUX4Z8xH](https://discord.gg/pscUX4Z8xH)**
+- 💬 Server: **[discord.gg/pscUX4Z8xH](https://discord.gg/pscUX4Z8xH)** · Personal Discord: `YOUR_DISCORD_TAG`
 
 ---
 
