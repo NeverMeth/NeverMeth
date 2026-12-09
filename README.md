@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NeverMeth/NeverMeth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `NeveR` 🐾
 
-Here are some ideas to get you started:
+**Roblox Scripter | Lua** · **Creator of Nota HUB**  
+<sub>*just a cat on a keyboard pressing random keys until it compiles*</sub>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+[![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join%20The%20Chaos-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/YOUR_INVITE_CODE)
+
+</div>
+
+---
+
+### `Stuff I Pretend To Know`
+
+<div align="center">
+
+![Lua](https://img.shields.io/badge/Lua-0d1117?style=for-the-badge&logo=lua&logoColor=2C2D72)
+![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
+![Windows](https://img.shields.io/badge/Windows-0d1117?style=for-the-badge&logo=windows&logoColor=0078D6)
+
+<sub>*Lua for Roblox, Python for laziness, Git for `ctrl+z`, Windows because yes.*</sub>
+
+</div>
+
+---
+
+### `Projects`
+
+| Project | What is it? | Status |
+| :--- | :--- | :--- |
+| **[Nota HUB](https://discord.gg/YOUR_INVITE_CODE)** | My pride & joy (somehow works) | `Alive` |
+| **Something Else™** | Either a masterpiece or 400 syntax errors | `Soonish` |
+
+---
+
+<div align="center">
+  <sub>no thoughts, head empty, only lua 🐱</sub>
+</div>
