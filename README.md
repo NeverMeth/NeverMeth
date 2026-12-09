@@ -11,7 +11,7 @@
 <br/><br/>
 
 [![Nota HUB Discord](https://img.shields.io/badge/Nota%20HUB%20Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/pscUX4Z8xH)
-![Personal Discord](https://img.shields.io/badge/Discord-YOUR_DISCORD_TAG-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
+![Personal Discord](https://img.shields.io/badge/Discord-sosikamne-0d1117?style=for-the-badge&logo=discord&logoColor=5865F2)
 
 </div>
 
