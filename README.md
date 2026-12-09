@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/NeverMeth">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Roblox+Scripter+%7C+Lua;Cybersecurity+enjoyer;Lazy+dev+%E2%80%A2+AI-assisted+sometimes" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=620&lines=Roblox+Scripter+%7C+Lua;Cybersecurity+enjoyer;Lazy+dev+%E2%80%A2+AI-assisted+sometimes;I+actually+know+what+my+code+does+(mostly)" alt="Typing SVG" />
 </a>
 
 <br/><br/>
