@@ -23,7 +23,7 @@
 
 - 🎮 **Roblox Scripter** working mostly with **Lua**
 - 🔐 Interested in **cybersecurity** and how things work under the hood
-- 🤖 Pretty **lazy** — I let **AI** handle the boring parts sometimes *(not a vibe coder, I actually know what my code does)*
+- 🤖 Pretty **lazy** — I let **AI** handle the boring parts sometimes *(not a vibe coder, i swear)*
 
 ---
 
