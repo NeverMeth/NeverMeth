@@ -22,7 +22,7 @@
 
 ### `About Me`
 
-- 🎮 **Roblox Scripter** working mostly with **Lua**
+- 🎮 **Newbie Scripter** working mostly with **shit rn**
 - 🔐 Interested in **cybersecurity** and how things work under the hood
 - 🦉 **Night owl** — I do my best work late at night
 - 🤖 Pretty **lazy** — I let **AI** handle the boring parts sometimes *(not a vibe coder, i swear)*
